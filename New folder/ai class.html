@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoCare Motors | Car Servicing & Repairs</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+  body { color: #222; line-height: 1.6; }
+  header { background: #0d1b2a; color: #fff; padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { font-size: 1.5rem; }
+  nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: bold; }
+  .hero { background: linear-gradient(rgba(13,27,42,0.8), rgba(13,27,42,0.8)), url('https://via.placeholder.com/1200x600') center/cover; color: #fff; text-align: center; padding: 100px 10%; }
+  .hero h2 { font-size: 2.5rem; margin-bottom: 15px; }
+  .btn { display: inline-block; background: #fca311; color: #000; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 20px; }
+  .section { padding: 60px 10%; }
+  .section h3 { text-align: center; font-size: 2rem; margin-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+  .card { background: #f5f5f5; padding: 25px; border-radius: 8px; text-align: center; }
+  .card h4 { margin-bottom: 10px; color: #0d1b2a; }
+  .about { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+  .about div { flex: 1 1 300px; }
+  form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: 0 auto; }
+  input, textarea { padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+  button { background: #0d1b2a; color: #fff; padding: 12px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; }
+  footer { background: #0d1b2a; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
+  @media (max-width: 768px) {
+    nav { display: none; }
+    .hero h2 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AutoCare Motors</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Keep Your Car Running Smooth</h2>
+  <p>Professional servicing, diagnostics, and repairs by certified mechanics.</p>
+  <a href="#contact" class="btn">Book a Service</a>
+</section>
+
+<section id="services" class="section">
+  <h3>Our Services</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>Engine Diagnostics</h4>
+      <p>Quick computer diagnostics to find and fix issues fast.</p>
+    </div>
+    <div class="card">
+      <h4>Oil & Filter Change</h4>
+      <p>High-quality oil and filters to extend engine life.</p>
+    </div>
+    <div class="card">
+      <h4>Brake Service</h4>
+      <p>Brake pad replacement, rotor resurfacing, and fluid checks.</p>
+    </div>
+    <div class="card">
+      <h4>AC Repair</h4>
+      <p>Keep cool with full AC system service and regassing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section" style="background:#f9f9f9;">
+  <h3>Why Choose Us</h3>
+  <div class="about">
+    <div>
+      <img src="https://via.placeholder.com/500x300" alt="Mechanic working" style="width:100%; border-radius:8px;">
+    </div>
+    <div>
+      <h4>Trusted by Drivers for 15+ Years</h4>
+      <p>We use genuine parts, upfront pricing, and back our work with a 12-month warranty. No surprises, just honest service.</p>
+      <ul style="margin-top:15px; padding-left:20px;">
+        <li><strong>Certified Mechanics</strong>: Trained on all major brands</li>
+        <li><strong>Fast Turnaround</strong>: Most services done same day</li>
+        <li><strong>Transparent Pricing</strong>: Quote before we start</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h3>Get in Touch</h3>
+  <form onsubmit="alert('Thanks! We will contact you soon.'); return false;">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="tel" placeholder="Phone Number">
+    <textarea rows="5" placeholder="Tell us about your car issue" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p style="text-align:center; margin-top:20px;">
+    <strong>Address:</strong> 123 Mechanic Lane, Industrial Area<br>
+    <strong>Phone:</strong> +1 555 123 4567<br>
+    <strong>Hours:</strong> Mon-Sat 8am - 6pm
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 AutoCare Motors. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+</body>
+</html>
